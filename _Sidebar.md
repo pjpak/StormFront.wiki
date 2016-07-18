@@ -5,7 +5,7 @@
 * Getting Started
   * [[ Software Installation | Software Installation ]]
   * [[ Checking out the Project | Checking out the Project ]]
-  * [[ Setting up Eclipse | Setting up Eclipse ]]
+  * [[ Setting up redis properties | Setting up redis properties ]]
   * [[ Running Tests Locally | Running Tests Locally ]]
 * Other
   * [[ Development Process | Development Process ]]
