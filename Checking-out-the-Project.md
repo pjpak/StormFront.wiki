@@ -1,8 +1,9 @@
 cd into your dev folder and:<br>
 git clone git@github.com:mjacobsen4DFM/StormFront.git<br>
 
-# Edit apache-storm yaml
+# Edit apache-storm yaml. Note wiki formatting changing "-" char, view Edit Page
   vi ~/apache-storm-0.10.0/conf/storm.yaml<br>
+
   add:<br>
   storm.zookeeper.servers:<br>
   - "localhost"<br>
