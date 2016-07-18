@@ -1,3 +1,7 @@
+#Troubleshooting:<br>
+ssh -i .ssh/dfm/stormfrontdev.pem    ubuntu@ec2-54-209-87-212.compute-1.amazonaws.com<br>
+tail -f /home/storm/apache-storm/logs/*.log<br>
+
 #DEV:<br>
 StormFront/PubSubHub-dev ubuntu@ec2-54-209-87-212.compute-1.amazonaws.com<br>
 StormFront/Interface-dev ubuntu@ec2-52-90-252-213.compute-1.amazonaws.com<br>
