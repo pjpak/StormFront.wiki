@@ -1,7 +1,7 @@
 * [[ Home | Home ]]
 * Team
   * [Wiki Guidelines (external wiki) ] ( https://github.com/dfmedia/architects-wiki/wiki/Wiki-Guidelines )
-  * [ QA Slack channel ] ( https://digitalfirstmedia.slack.com/messages/pd-dfm-cms/ )
+  * [ Slack channel ] ( https://digitalfirstmedia.slack.com/messages/pd-dfm-cms/ )
 * Getting Started
   * [[ Software Installation | Software Installation ]]
   * [[ Checking out the Project | Checking out the Project ]]
