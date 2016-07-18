@@ -8,4 +8,4 @@
   * [[ Setting up redis properties | Setting up redis properties ]]
   * [[ Build and Run Locally | Build and Run Locally ]]
 * Other
-  * [[ Development Process | Development Process ]]
+  * [[ Admin Links | Admin Links ]]
