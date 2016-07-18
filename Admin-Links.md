@@ -6,6 +6,9 @@ tail -f /home/storm/apache-storm/logs/*.log<br>
 StormFront/PubSubHub-dev ubuntu@ec2-54-209-87-212.compute-1.amazonaws.com<br>
 StormFront/Interface-dev ubuntu@ec2-52-90-252-213.compute-1.amazonaws.com<br>
 
+Dev StormUI: http://ec2-54-209-87-212.compute-1.amazonaws.com:8080/<br>
+
+
 #PROD:<br>
 StormFront/PubSubHub-master ubuntu@ec2-52-32-255-112.us-west-2.compute.amazonaws.com<br>
 StormFront/Interface-master ubuntu@ec2-52-33-150-99.us-west-2.compute.amazonaws.com<br>
