@@ -6,3 +6,9 @@
   cd to zookeeper-3.5.1-alpha install dir<br>
   bin/zkServer.sh start<br>
   bin/zkCli.sh<br>
+
+# Start apache-storm<br>
+  cd to apache-storm-0.10.0 install dir<br>
+  bin/storm nimbus
+  bin/storm supervisor
+  bin/storm ui
