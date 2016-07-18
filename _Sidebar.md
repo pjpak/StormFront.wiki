@@ -6,6 +6,6 @@
   * [[ Software Installation | Software Installation ]]
   * [[ Checking out the Project | Checking out the Project ]]
   * [[ Setting up redis properties | Setting up redis properties ]]
-  * [[ Running Tests Locally | Running Tests Locally ]]
+  * [[ Build and Run Locally | Build and Run Locally ]]
 * Other
   * [[ Development Process | Development Process ]]
