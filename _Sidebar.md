@@ -9,3 +9,4 @@
   * [[ Build and Run Locally | Build and Run Locally ]]
 * Other
   * [[ Admin Links | Admin Links ]]
+  * [[ Restart Prod | Restart Prod ]]
