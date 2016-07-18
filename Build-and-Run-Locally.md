@@ -15,3 +15,14 @@
 
 # Use browser
   http://localhost:8081
+
+# Start storm process<br>
+  cd ~/StormFront<br>
+
+  ~/bin/apache-storm-0.10.1/bin/storm jar PubSubHub/target/PubSubHub-0.10.10-jar-with-dependencies.jar com.DFM.StormFront.PubSubHub.Storm.Topology.PubSubHubTopology -mode storm -loc local<br>
+
+  ~/bin/apache-storm-0.10.1/bin/storm jar PubSubHub/target/PubSubHub-0.10.10-jar-with-dependencies.jar com.DFM.StormFront.PubSubHub.Storm.Topology.PubSubHubTopology -mode storm -loc dev -pubsearch publishers:AP:AP-Online-National-News<br>
+
+# For running against dev, confirm articles are moving into WP by logging into dash:<br>
+
+https://twincities.dfmdev.com/wp-admin/index.php
