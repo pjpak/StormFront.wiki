@@ -3,6 +3,7 @@ native Ubuntu. The following projects and versions need to be installed to mirro
 the production env:
 
 JDK8<br>
+Maven<br>
 redis-3.0.5<br>
 apache-storm-0.10.0   // im using 0.10.1<br>
 zookeeper-3.5.1-alpha<br>
