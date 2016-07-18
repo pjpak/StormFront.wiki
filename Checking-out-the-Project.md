@@ -5,6 +5,7 @@ git clone git@github.com:mjacobsen4DFM/StormFront.git<br>
   vi ~/apache-storm-0.10.0/conf/storm.yaml<br>
 
   add:<br>
+
   storm.zookeeper.servers:<br>
   - "localhost"<br>
   storm.local.dir: "/tmp/storm-data/"<br>
