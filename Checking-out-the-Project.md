@@ -1,7 +1,7 @@
 cd into your dev folder and:<br>
 git clone git@github.com:mjacobsen4DFM/StormFront.git<br>
 
-# Edit apache-storm yaml. Note wiki formatting changing "-" char, view Edit Page
+# Edit apache-storm yaml. Note wiki formatting changing "-" char, use Edit button to view.
   vi ~/apache-storm-0.10.0/conf/storm.yaml<br>
 
   add:<br>
