@@ -1,6 +1,15 @@
 #Troubleshooting:<br>
 ssh -i .ssh/dfm/stormfrontdev.pem    ubuntu@ec2-54-209-87-212.compute-1.amazonaws.com<br>
 tail -f /home/storm/apache-storm/logs/*.log<br>
+sudo stop storm-nimbus<br>
+sudo stop storm-supervisor<br> 
+sudo stop storm-ui<br>
+sudo stop storm-logviewer<br>
+sudo start storm-nimbus<br>
+sudo start storm-supervisor<br> 
+sudo start storm-ui<br>
+sudo start storm-logviewer<br>
+
 
 #DEV:<br>
 StormFront/PubSubHub-dev ubuntu@ec2-54-209-87-212.compute-1.amazonaws.com<br>
