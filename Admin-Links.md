@@ -25,4 +25,4 @@ StormFront/Redis-master ubuntu@ec2-52-35-19-0.us-west-2.compute.amazonaws.com<br
 StormFront/Redis-slave ubuntu@ec2-52-33-201-116.us-west-2.compute.amazonaws.com<br>
 
 Prod StormUI: http://ec2-52-32-255-112.us-west-2.compute.amazonaws.com:8080/<br>
-Prod Glassfish Interface: https://ec2-52-90-252-213.compute-1.amazonaws.com:7727<br>
+Prod Glassfish Interface: https://ec2-52-33-150-99.us-west-2.compute.amazonaws.com:7727<br>
