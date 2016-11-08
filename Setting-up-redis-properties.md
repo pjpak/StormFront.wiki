@@ -6,6 +6,6 @@ redisHost_default=ec2-52-35-19-0.us-west-2.compute.amazonaws.com<br>
 
 redisHost_live=ec2-52-35-19-0.us-west-2.compute.amazonaws.com<br>
 
-redisHost_dev=ec2-52-35-19-0.us-west-2.compute.amazonaws.com<br>
+redisHost_dev=ec2-52-41-19-176.us-west-2.compute.amazonaws.com<br>
 
 redisHost_local=localhost<br>
