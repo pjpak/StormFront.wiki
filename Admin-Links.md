@@ -1,6 +1,18 @@
 #Troubleshooting:<br>
+Check wirehub for new articles:<br>
+https://wirehub-digitalfirstmedia-com.go-vip.co/wp-admin
+<br>
+If recent articles in past 2 hours have not gone into wirehub check UI:
+
+Check StormFront UI:<br>
+http://ec2-52-32-255-112.us-west-2.compute.amazonaws.com:8080/index.html
+<br>
+Click PubSubHubTopology link. If things look really dead click Kill button.<br>
+
+
 ssh -i .ssh/dfm/stormfrontdev.pem    ubuntu@ec2-52-41-19-176.us-west-2.compute.amazonaws.com<br>
 tail -f /home/storm/apache-storm/logs/*.log<br>
+
 sudo stop storm-nimbus<br>
 sudo stop storm-supervisor<br> 
 sudo stop storm-ui<br>
@@ -10,6 +22,11 @@ sudo start storm-supervisor<br>
 sudo start storm-ui<br>
 sudo start storm-logviewer<br>
 
+#Deploy:<br>
+If stopping and starting services (steps above) does not fix wirehub getting new articles,
+we need to Deploy Storm.<br>
+https://digital-first-media.deploybot.com/session/new
+<br>
 
 #DEV:<br>
 StormFront/PubSubHub-dev<br>
