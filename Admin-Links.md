@@ -1,3 +1,7 @@
+#Production Server Access:<br>
+Access to Production Servers is controlled with AWS accounts. If you do not
+have an account please contact Kevin Graves.<br>
+
 #Troubleshooting:<br>
 Check wirehub for new articles:<br>
 https://wirehub-digitalfirstmedia-com.go-vip.co/wp-admin
@@ -10,7 +14,7 @@ http://ec2-52-32-255-112.us-west-2.compute.amazonaws.com:8080/index.html
 Click PubSubHubTopology link. If things look really dead click Kill button.<br>
 
 
-ssh -i .ssh/dfm/stormfrontprod.pem    ubuntu@ec2-52-41-19-176.us-west-2.compute.amazonaws.com<br>
+ssh -i .ssh/dfm/stormfrontprod.pem    ubuntu@ec2-52-32-255-112.us-west-2.compute.amazonaws.com<br>
 tail -f /home/storm/apache-storm/logs/*.log<br>
 
 sudo stop storm-nimbus<br>
