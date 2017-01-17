@@ -27,6 +27,8 @@ sudo start storm-ui<br>
 sudo start storm-logviewer<br>
 
 #Deploy:<br>
+Deactivate, wait, and deploy.
+
 If stopping and starting services (steps above) does not fix wirehub getting new articles,
 we need to Deploy Storm.<br>
 https://digital-first-media.deploybot.com/session/new
